@@ -14,19 +14,18 @@ files = [
 
 [[package]]
 name = "aiosmtplib"
-version = "5.1.5"
+version = "6.0.0"
 description = "asyncio SMTP client"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "aiosmtplib-5.1.5-py3-none-any.whl", hash = "sha256:56af72a7388baa466908aa605862d8b3463a693f972e95307b03122bc5e3226d"},
-    {file = "aiosmtplib-5.1.5.tar.gz", hash = "sha256:56e9c6d225d5e7c90f0e0627893c9088e32c5fdcdbbd97b9bfd2c9a6b10de123"},
+    {file = "aiosmtplib-6.0.0-py3-none-any.whl", hash = "sha256:172b58ac414c46702ac29ec1a46ef7380b9b900013f5f7fb0a93ad94ba818877"},
+    {file = "aiosmtplib-6.0.0.tar.gz", hash = "sha256:0ccbc41b9628fec217b621a6d30650288bec05c53aedd1cd9f3d0d3afe27469c"},
 ]
 
 [package.extras]
-docs = ["furo (>=2023.9.10)", "sphinx (>=7.0.0)", "sphinx-autodoc-typehints (>=1.24.0)", "sphinx-copybutton (>=0.5.0)"]
-uvloop = ["uvloop (>=0.18)"]
+uvloop = ["uvloop (>=0.18) ; sys_platform != \"win32\""]
 
 [[package]]
 name = "aiosqlite"
@@ -1939,4 +1938,4 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "97b1843e90978a7dd3cd1fa7622b401bead54b4e1cf5646d7de0da22118e2d9f"
+content-hash = "5e1229318f3c4657991388bbe1a1d4147705a792920993f541af519cab506ee0"
